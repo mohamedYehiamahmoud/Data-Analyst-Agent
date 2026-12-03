@@ -37,7 +37,7 @@ An experiment using **smolagents** with a local **Qwen 2.5 3B Instruct** model t
 ### Additional Experiments
 
 - `local_analytic_agent.ipynb`
-- `demo_code (1).ipynb`
+- `smolagents_csv_analyst.ipynb`
 
 These notebooks contain additional experiments around local and agentic data analysis.
 
@@ -83,7 +83,7 @@ Generate report + visualizations
 
 ## Getting Started
 
-Create a Python environment and install the dependencies required by the notebook you want to run. The notebooks contain their own installation cells for the main libraries.
+Create a Python environment and run `pip install -r requirements.txt`. Versions are not pinned yet. The Colab-specific cells (Drive mount, secrets) run only in Google Colab.
 
 For the Groq-based workflows, provide a `GROQ_API_KEY` through your environment or notebook secret store.
 
@@ -109,7 +109,7 @@ This repository is an engineering/learning project. The current focus is experim
 
 - isolated code execution
 - automated tests
-- dependency management
+- pinned dependency versions
 - structured tool interfaces
 - better evaluation of generated analyses
 - packaging the workflow as an API or service
